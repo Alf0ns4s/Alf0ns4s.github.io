@@ -1,6 +1,6 @@
 {
- "synced": "2026-11-28T15:13:45+00:00",
- "stats_updated": "2026-11-28T07:49:56+00:00",
+ "synced": "2026-11-28T15:25:36+00:00",
+ "stats_updated": "2026-11-28T15:25:19+00:00",
  "channels": [
   {
    "id": "deep-sea-files",
@@ -7772,7 +7772,7 @@
    "url": "https://youtube.com/shorts/UyU3Ihs8fbE",
    "privacy": "public",
    "publish_at": "2026-10-17T00:30:00.000Z",
-   "views": 1109,
+   "views": 1110,
    "likes": 15,
    "comments": 2,
    "analytics": {
@@ -8500,15 +8500,15 @@
    }
   ],
   "worker": {
-   "updated": "2026-11-28T15:13:42.721775+00:00",
-   "stage": "writing",
+   "updated": "2026-11-28T15:13:58.066727+00:00",
+   "stage": "dashboard",
    "failures": []
   },
   "schedule": "Cloud writer: hourly at :03. Cloud renderer: every 15 minutes at :13, :28, :43 and :58. Delayed runs catch up within existing limits.",
-  "snapshot_at": "2026-11-28T15:13:45.870771+00:00"
+  "snapshot_at": "2026-11-28T15:25:36.846033+00:00"
  },
  "insights": {
-  "updated": "2026-11-28T07:50:05+00:00",
+  "updated": "2026-11-28T15:25:32+00:00",
   "videos_analysed": 98,
   "rules": [
    {
