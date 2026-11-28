@@ -1,6 +1,6 @@
 {
- "synced": "2026-11-28T23:28:45+00:00",
- "stats_updated": "2026-11-28T17:33:07+00:00",
+ "synced": "2026-11-28T23:41:20+00:00",
+ "stats_updated": "2026-11-28T23:41:03+00:00",
  "channels": [
   {
    "id": "deep-sea-files",
@@ -185,6 +185,13 @@
     },
     {
      "day": "2026-11-25",
+     "views": 1,
+     "estimatedMinutesWatched": 0,
+     "subscribersGained": 0,
+     "subscribersLost": 0
+    },
+    {
+     "day": "2026-11-26",
      "views": 1,
      "estimatedMinutesWatched": 0,
      "subscribersGained": 0,
@@ -722,6 +729,13 @@
      "estimatedMinutesWatched": 0,
      "subscribersGained": 0,
      "subscribersLost": 0
+    },
+    {
+     "day": "2026-11-26",
+     "views": 1,
+     "estimatedMinutesWatched": 0,
+     "subscribersGained": 0,
+     "subscribersLost": 0
     }
    ],
    "audience": {
@@ -1221,6 +1235,13 @@
      "estimatedMinutesWatched": 0,
      "subscribersGained": 0,
      "subscribersLost": 0
+    },
+    {
+     "day": "2026-11-26",
+     "views": 0,
+     "estimatedMinutesWatched": 0,
+     "subscribersGained": 0,
+     "subscribersLost": 0
     }
    ],
    "audience": {
@@ -1695,6 +1716,13 @@
     },
     {
      "day": "2026-11-25",
+     "views": 0,
+     "estimatedMinutesWatched": 0,
+     "subscribersGained": 0,
+     "subscribersLost": 0
+    },
+    {
+     "day": "2026-11-26",
      "views": 0,
      "estimatedMinutesWatched": 0,
      "subscribersGained": 0,
@@ -2398,7 +2426,7 @@
    "likes": 10,
    "comments": 0,
    "analytics": {
-    "views": 1029,
+    "views": 1030,
     "estimatedMinutesWatched": 130,
     "averageViewDuration": 20,
     "averageViewPercentage": 71.94,
@@ -2541,7 +2569,7 @@
    "url": "https://youtube.com/shorts/tUtHQNOaJUc",
    "privacy": "public",
    "publish_at": "2026-11-07T22:30:00.000Z",
-   "views": 652,
+   "views": 653,
    "likes": 10,
    "comments": 0,
    "analytics": {
@@ -3610,10 +3638,10 @@
    "likes": 4,
    "comments": 0,
    "analytics": {
-    "views": 253,
-    "estimatedMinutesWatched": 37,
+    "views": 254,
+    "estimatedMinutesWatched": 38,
     "averageViewDuration": 15,
-    "averageViewPercentage": 50.49,
+    "averageViewPercentage": 51.03,
     "subscribersGained": 0,
     "likes": 4,
     "shares": 0,
@@ -3802,7 +3830,7 @@
    "url": "https://youtube.com/shorts/qq-nWdLaJSo",
    "privacy": "public",
    "publish_at": "2026-11-03T22:30:00.000Z",
-   "views": 393,
+   "views": 394,
    "likes": 5,
    "comments": 0,
    "analytics": {
@@ -8500,15 +8528,15 @@
    }
   ],
   "worker": {
-   "updated": "2026-11-28T23:28:43.014639+00:00",
-   "stage": "writing",
+   "updated": "2026-11-28T23:29:00.187455+00:00",
+   "stage": "dashboard",
    "failures": []
   },
   "schedule": "Cloud writer: hourly at :03. Cloud renderer: every 15 minutes at :13, :28, :43 and :58. Delayed runs catch up within existing limits.",
-  "snapshot_at": "2026-11-28T23:28:45.565051+00:00"
+  "snapshot_at": "2026-11-28T23:41:20.890863+00:00"
  },
  "insights": {
-  "updated": "2026-11-28T17:33:16+00:00",
+  "updated": "2026-11-28T23:41:15+00:00",
   "videos_analysed": 98,
   "rules": [
    {
@@ -8534,7 +8562,7 @@
   ],
   "start_hold": 0.943,
   "experiments": {
-   "deep-sea-files": "under 32s"
+   "outbreak-files": "under 32s"
   },
   "targets": {
    "words": [
