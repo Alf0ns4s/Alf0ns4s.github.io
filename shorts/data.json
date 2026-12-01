@@ -1,6 +1,6 @@
 {
- "synced": "2026-12-01T10:51:23+00:00",
- "stats_updated": "2026-11-30T22:36:35+00:00",
+ "synced": "2026-12-01T16:05:54+00:00",
+ "stats_updated": "2026-12-01T16:05:37+00:00",
  "channels": [
   {
    "id": "deep-sea-files",
@@ -15,13 +15,6 @@
    "uploads": 26,
    "analytics": true,
    "daily": [
-    {
-     "day": "2026-11-03",
-     "views": 424,
-     "estimatedMinutesWatched": 47,
-     "subscribersGained": 0,
-     "subscribersLost": 0
-    },
     {
      "day": "2026-11-04",
      "views": 274,
@@ -549,6 +542,11 @@
      "date": "2026-11-30",
      "subscribers": 23,
      "views": 19316
+    },
+    {
+     "date": "2026-12-01",
+     "subscribers": 23,
+     "views": 19316
     }
    ]
   },
@@ -561,17 +559,10 @@
     "23:15"
    ],
    "subscribers": 8,
-   "views": 9902,
+   "views": 9903,
    "uploads": 25,
    "analytics": true,
    "daily": [
-    {
-     "day": "2026-11-03",
-     "views": 298,
-     "estimatedMinutesWatched": 26,
-     "subscribersGained": 0,
-     "subscribersLost": 0
-    },
     {
      "day": "2026-11-04",
      "views": 371,
@@ -1065,6 +1056,11 @@
      "date": "2026-11-30",
      "subscribers": 8,
      "views": 9902
+    },
+    {
+     "date": "2026-12-01",
+     "subscribers": 8,
+     "views": 9903
     }
    ]
   },
@@ -1081,13 +1077,6 @@
    "uploads": 27,
    "analytics": true,
    "daily": [
-    {
-     "day": "2026-11-03",
-     "views": 552,
-     "estimatedMinutesWatched": 59,
-     "subscribersGained": 0,
-     "subscribersLost": 0
-    },
     {
      "day": "2026-11-04",
      "views": 147,
@@ -1560,6 +1549,11 @@
      "date": "2026-11-30",
      "subscribers": 10,
      "views": 9739
+    },
+    {
+     "date": "2026-12-01",
+     "subscribers": 10,
+     "views": 9739
     }
    ]
   },
@@ -1576,13 +1570,6 @@
    "uploads": 20,
    "analytics": true,
    "daily": [
-    {
-     "day": "2026-11-03",
-     "views": 1018,
-     "estimatedMinutesWatched": 443,
-     "subscribersGained": 0,
-     "subscribersLost": 0
-    },
     {
      "day": "2026-11-04",
      "views": 850,
@@ -2054,6 +2041,11 @@
     },
     {
      "date": "2026-11-30",
+     "subscribers": 19,
+     "views": 10715
+    },
+    {
+     "date": "2026-12-01",
      "subscribers": 19,
      "views": 10715
     }
@@ -2556,7 +2548,7 @@
    "url": "https://youtube.com/shorts/5EN6t23FiIk",
    "privacy": "public",
    "publish_at": "2026-11-07T01:30:00.000Z",
-   "views": 243,
+   "views": 244,
    "likes": 3,
    "comments": 2,
    "analytics": {
@@ -3674,7 +3666,7 @@
    "url": "https://youtube.com/shorts/96bXaFxSHYI",
    "privacy": "public",
    "publish_at": "2026-11-04T22:30:00.000Z",
-   "views": 258,
+   "views": 259,
    "likes": 4,
    "comments": 0,
    "analytics": {
@@ -8568,15 +8560,15 @@
    }
   ],
   "worker": {
-   "updated": "2026-12-01T10:51:20.704161+00:00",
-   "stage": "writing",
+   "updated": "2026-12-01T10:51:34.537079+00:00",
+   "stage": "dashboard",
    "failures": []
   },
   "schedule": "Cloud writer: hourly at :03. Cloud renderer: every 15 minutes at :13, :28, :43 and :58. Delayed runs catch up within existing limits.",
-  "snapshot_at": "2026-12-01T10:51:23.743727+00:00"
+  "snapshot_at": "2026-12-01T16:05:54.687208+00:00"
  },
  "insights": {
-  "updated": "2026-11-30T22:36:43+00:00",
+  "updated": "2026-12-01T16:05:47+00:00",
   "videos_analysed": 98,
   "rules": [
    {
