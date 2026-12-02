@@ -1,6 +1,6 @@
 {
- "synced": "2026-12-01T16:05:54+00:00",
- "stats_updated": "2026-12-01T16:05:37+00:00",
+ "synced": "2026-12-02T02:05:49+00:00",
+ "stats_updated": "2026-12-02T02:05:38+00:00",
  "channels": [
   {
    "id": "deep-sea-files",
@@ -11,17 +11,10 @@
     "00:30"
    ],
    "subscribers": 23,
-   "views": 19316,
+   "views": 19317,
    "uploads": 26,
    "analytics": true,
    "daily": [
-    {
-     "day": "2026-11-04",
-     "views": 274,
-     "estimatedMinutesWatched": 38,
-     "subscribersGained": 1,
-     "subscribersLost": 0
-    },
     {
      "day": "2026-11-05",
      "views": 1271,
@@ -185,6 +178,13 @@
     },
     {
      "day": "2026-11-28",
+     "views": 3,
+     "estimatedMinutesWatched": 0,
+     "subscribersGained": 0,
+     "subscribersLost": 0
+    },
+    {
+     "day": "2026-11-29",
      "views": 3,
      "estimatedMinutesWatched": 0,
      "subscribersGained": 0,
@@ -547,6 +547,11 @@
      "date": "2026-12-01",
      "subscribers": 23,
      "views": 19316
+    },
+    {
+     "date": "2026-12-02",
+     "subscribers": 23,
+     "views": 19317
     }
    ]
   },
@@ -563,13 +568,6 @@
    "uploads": 25,
    "analytics": true,
    "daily": [
-    {
-     "day": "2026-11-04",
-     "views": 371,
-     "estimatedMinutesWatched": 55,
-     "subscribersGained": 0,
-     "subscribersLost": 0
-    },
     {
      "day": "2026-11-05",
      "views": 696,
@@ -734,6 +732,13 @@
     {
      "day": "2026-11-28",
      "views": 1,
+     "estimatedMinutesWatched": 0,
+     "subscribersGained": 0,
+     "subscribersLost": 0
+    },
+    {
+     "day": "2026-11-29",
+     "views": 3,
      "estimatedMinutesWatched": 0,
      "subscribersGained": 0,
      "subscribersLost": 0
@@ -1061,6 +1066,11 @@
      "date": "2026-12-01",
      "subscribers": 8,
      "views": 9903
+    },
+    {
+     "date": "2026-12-02",
+     "subscribers": 8,
+     "views": 9903
     }
    ]
   },
@@ -1077,13 +1087,6 @@
    "uploads": 27,
    "analytics": true,
    "daily": [
-    {
-     "day": "2026-11-04",
-     "views": 147,
-     "estimatedMinutesWatched": 15,
-     "subscribersGained": 0,
-     "subscribersLost": 0
-    },
     {
      "day": "2026-11-05",
      "views": 977,
@@ -1248,6 +1251,13 @@
     {
      "day": "2026-11-28",
      "views": 0,
+     "estimatedMinutesWatched": 0,
+     "subscribersGained": 0,
+     "subscribersLost": 0
+    },
+    {
+     "day": "2026-11-29",
+     "views": 2,
      "estimatedMinutesWatched": 0,
      "subscribersGained": 0,
      "subscribersLost": 0
@@ -1554,6 +1564,11 @@
      "date": "2026-12-01",
      "subscribers": 10,
      "views": 9739
+    },
+    {
+     "date": "2026-12-02",
+     "subscribers": 10,
+     "views": 9739
     }
    ]
   },
@@ -1566,17 +1581,10 @@
     "03:30"
    ],
    "subscribers": 19,
-   "views": 10715,
+   "views": 10716,
    "uploads": 20,
    "analytics": true,
    "daily": [
-    {
-     "day": "2026-11-04",
-     "views": 850,
-     "estimatedMinutesWatched": 326,
-     "subscribersGained": 0,
-     "subscribersLost": 0
-    },
     {
      "day": "2026-11-05",
      "views": 308,
@@ -1742,6 +1750,13 @@
      "day": "2026-11-28",
      "views": 1,
      "estimatedMinutesWatched": 0,
+     "subscribersGained": 0,
+     "subscribersLost": 0
+    },
+    {
+     "day": "2026-11-29",
+     "views": 8,
+     "estimatedMinutesWatched": 1,
      "subscribersGained": 0,
      "subscribersLost": 0
     }
@@ -2048,6 +2063,11 @@
      "date": "2026-12-01",
      "subscribers": 19,
      "views": 10715
+    },
+    {
+     "date": "2026-12-02",
+     "subscribers": 19,
+     "views": 10716
     }
    ]
   }
@@ -2120,10 +2140,10 @@
    "likes": 13,
    "comments": 0,
    "analytics": {
-    "views": 726,
+    "views": 727,
     "estimatedMinutesWatched": 118,
     "averageViewDuration": 24,
-    "averageViewPercentage": 77.53,
+    "averageViewPercentage": 77.29,
     "subscribersGained": 1,
     "likes": 13,
     "shares": 0,
@@ -2552,7 +2572,7 @@
    "likes": 3,
    "comments": 2,
    "analytics": {
-    "views": 241,
+    "views": 243,
     "estimatedMinutesWatched": 72,
     "averageViewDuration": 30,
     "averageViewPercentage": 39.67,
@@ -2605,10 +2625,10 @@
    "likes": 10,
    "comments": 0,
    "analytics": {
-    "views": 653,
-    "estimatedMinutesWatched": 91,
+    "views": 654,
+    "estimatedMinutesWatched": 92,
     "averageViewDuration": 16,
-    "averageViewPercentage": 55.91,
+    "averageViewPercentage": 55.98,
     "subscribersGained": 0,
     "likes": 10,
     "shares": 0,
@@ -3526,8 +3546,8 @@
    "likes": 19,
    "comments": 2,
    "analytics": {
-    "views": 1008,
-    "estimatedMinutesWatched": 472,
+    "views": 1009,
+    "estimatedMinutesWatched": 473,
     "averageViewDuration": 42,
     "averageViewPercentage": 51.66,
     "subscribersGained": 0,
@@ -3670,7 +3690,7 @@
    "likes": 4,
    "comments": 0,
    "analytics": {
-    "views": 254,
+    "views": 256,
     "estimatedMinutesWatched": 38,
     "averageViewDuration": 15,
     "averageViewPercentage": 51.03,
@@ -3717,8 +3737,8 @@
    "likes": 19,
    "comments": 1,
    "analytics": {
-    "views": 1179,
-    "estimatedMinutesWatched": 533,
+    "views": 1180,
+    "estimatedMinutesWatched": 534,
     "averageViewDuration": 42,
     "averageViewPercentage": 50.96000000000001,
     "subscribersGained": 0,
@@ -3766,10 +3786,10 @@
    "likes": 10,
    "comments": 0,
    "analytics": {
-    "views": 1070,
+    "views": 1071,
     "estimatedMinutesWatched": 160,
     "averageViewDuration": 19,
-    "averageViewPercentage": 68.36,
+    "averageViewPercentage": 68.26,
     "subscribersGained": 0,
     "likes": 10,
     "shares": 0,
@@ -3815,7 +3835,7 @@
    "likes": 5,
    "comments": 0,
    "analytics": {
-    "views": 442,
+    "views": 443,
     "estimatedMinutesWatched": 45,
     "averageViewDuration": 12,
     "averageViewPercentage": 39.88,
@@ -4004,7 +4024,7 @@
    "url": "https://youtube.com/shorts/LSij0PQBqZA",
    "privacy": "public",
    "publish_at": "2026-11-02T22:30:00.000Z",
-   "views": 483,
+   "views": 485,
    "likes": 4,
    "comments": 0,
    "analytics": {
@@ -6058,7 +6078,7 @@
    "likes": 7,
    "comments": 1,
    "analytics": {
-    "views": 303,
+    "views": 304,
     "estimatedMinutesWatched": 37,
     "averageViewDuration": 17,
     "averageViewPercentage": 45.39,
@@ -7578,10 +7598,10 @@
    "likes": 7,
    "comments": 1,
    "analytics": {
-    "views": 553,
+    "views": 554,
     "estimatedMinutesWatched": 84,
     "averageViewDuration": 19,
-    "averageViewPercentage": 48.23,
+    "averageViewPercentage": 48.19,
     "subscribersGained": 0,
     "likes": 7,
     "shares": 0,
@@ -7836,10 +7856,10 @@
    "likes": 15,
    "comments": 2,
    "analytics": {
-    "views": 1110,
+    "views": 1113,
     "estimatedMinutesWatched": 174,
     "averageViewDuration": 21,
-    "averageViewPercentage": 51.12,
+    "averageViewPercentage": 50.91,
     "subscribersGained": 5,
     "likes": 15,
     "shares": 0,
@@ -8190,8 +8210,8 @@
    "likes": 1,
    "comments": 1,
    "analytics": {
-    "views": 41,
-    "estimatedMinutesWatched": 4,
+    "views": 42,
+    "estimatedMinutesWatched": 5,
     "averageViewDuration": 36,
     "averageViewPercentage": 62.970000000000006,
     "subscribersGained": 0,
@@ -8469,7 +8489,7 @@
     "reason": "Waiting for the scheduled ChatGPT cloud writer",
     "waiting_since": "2026-11-10T17:48:23.210201+00:00",
     "retry_at": null,
-    "expected_slot": "2026-12-02T00:30:00+02:00",
+    "expected_slot": "2026-12-03T00:30:00+02:00",
     "series": null,
     "part": null,
     "pending_requests": 0,
@@ -8494,7 +8514,7 @@
     "reason": "Waiting for the scheduled ChatGPT cloud writer",
     "waiting_since": "2026-11-10T21:28:53.155089+00:00",
     "retry_at": null,
-    "expected_slot": "2026-12-01T23:15:00+02:00",
+    "expected_slot": "2026-12-02T23:15:00+02:00",
     "series": null,
     "part": null,
     "pending_requests": 0,
@@ -8519,7 +8539,7 @@
     "reason": "Waiting for the scheduled ChatGPT cloud writer",
     "waiting_since": "2026-11-11T00:28:36.595167+00:00",
     "retry_at": null,
-    "expected_slot": "2026-12-02T02:15:00+02:00",
+    "expected_slot": "2026-12-03T02:15:00+02:00",
     "series": null,
     "part": null,
     "pending_requests": 0,
@@ -8544,7 +8564,7 @@
     "reason": "Waiting for the scheduled ChatGPT cloud writer",
     "waiting_since": "2026-11-11T13:43:46.841309+00:00",
     "retry_at": null,
-    "expected_slot": "2026-12-02T03:30:00+02:00",
+    "expected_slot": "2026-12-03T03:30:00+02:00",
     "series": "The Loading Bay",
     "part": 3,
     "pending_requests": 0,
@@ -8565,10 +8585,10 @@
    "failures": []
   },
   "schedule": "Cloud writer: hourly at :03. Cloud renderer: every 15 minutes at :13, :28, :43 and :58. Delayed runs catch up within existing limits.",
-  "snapshot_at": "2026-12-01T16:05:54.687208+00:00"
+  "snapshot_at": "2026-12-02T02:05:49.907144+00:00"
  },
  "insights": {
-  "updated": "2026-12-01T16:05:47+00:00",
+  "updated": "2026-12-02T02:05:45+00:00",
   "videos_analysed": 98,
   "rules": [
    {
@@ -8594,7 +8614,7 @@
   ],
   "start_hold": 0.943,
   "experiments": {
-   "money-facts": "under 32s"
+   "deep-sea-files": "under 32s"
   },
   "targets": {
    "words": [
@@ -8658,7 +8678,7 @@
      {
       "title": "How Steam Lets You Refund, Then Rebuy for Less",
       "views": 1071,
-      "watched": 68.36,
+      "watched": 68.26,
       "duration": 27.5,
       "hook": "Bought a Steam game before a sale?",
       "hook_style": "question"
