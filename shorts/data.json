@@ -1,6 +1,6 @@
 {
- "synced": "2026-12-04T07:52:48+00:00",
- "stats_updated": "2026-12-03T17:18:27+00:00",
+ "synced": "2026-12-04T09:41:21+00:00",
+ "stats_updated": "2026-12-04T09:41:08+00:00",
  "channels": [
   {
    "id": "deep-sea-files",
@@ -10,18 +10,11 @@
    "post_times": [
     "00:30"
    ],
-   "subscribers": 23,
-   "views": 19321,
+   "subscribers": 22,
+   "views": 19324,
    "uploads": 26,
    "analytics": true,
    "daily": [
-    {
-     "day": "2026-11-06",
-     "views": 1318,
-     "estimatedMinutesWatched": 196,
-     "subscribersGained": 5,
-     "subscribersLost": 1
-    },
     {
      "day": "2026-11-07",
      "views": 237,
@@ -186,6 +179,13 @@
     {
      "day": "2026-11-30",
      "views": 3,
+     "estimatedMinutesWatched": 0,
+     "subscribersGained": 0,
+     "subscribersLost": 0
+    },
+    {
+     "day": "2026-12-01",
+     "views": 2,
      "estimatedMinutesWatched": 0,
      "subscribersGained": 0,
      "subscribersLost": 0
@@ -557,6 +557,11 @@
      "date": "2026-12-03",
      "subscribers": 23,
      "views": 19321
+    },
+    {
+     "date": "2026-12-04",
+     "subscribers": 22,
+     "views": 19324
     }
    ]
   },
@@ -569,17 +574,10 @@
     "23:15"
    ],
    "subscribers": 8,
-   "views": 9903,
+   "views": 9904,
    "uploads": 25,
    "analytics": true,
    "daily": [
-    {
-     "day": "2026-11-06",
-     "views": 31,
-     "estimatedMinutesWatched": 3,
-     "subscribersGained": 0,
-     "subscribersLost": 0
-    },
     {
      "day": "2026-11-07",
      "views": 743,
@@ -744,6 +742,13 @@
     {
      "day": "2026-11-30",
      "views": 1,
+     "estimatedMinutesWatched": 0,
+     "subscribersGained": 0,
+     "subscribersLost": 0
+    },
+    {
+     "day": "2026-12-01",
+     "views": 0,
      "estimatedMinutesWatched": 0,
      "subscribersGained": 0,
      "subscribersLost": 0
@@ -1081,6 +1086,11 @@
      "date": "2026-12-03",
      "subscribers": 8,
      "views": 9903
+    },
+    {
+     "date": "2026-12-04",
+     "subscribers": 8,
+     "views": 9904
     }
    ]
   },
@@ -1097,13 +1107,6 @@
    "uploads": 27,
    "analytics": true,
    "daily": [
-    {
-     "day": "2026-11-06",
-     "views": 21,
-     "estimatedMinutesWatched": 2,
-     "subscribersGained": 0,
-     "subscribersLost": 0
-    },
     {
      "day": "2026-11-07",
      "views": 58,
@@ -1268,6 +1271,13 @@
     {
      "day": "2026-11-30",
      "views": 0,
+     "estimatedMinutesWatched": 0,
+     "subscribersGained": 0,
+     "subscribersLost": 0
+    },
+    {
+     "day": "2026-12-01",
+     "views": 1,
      "estimatedMinutesWatched": 0,
      "subscribersGained": 0,
      "subscribersLost": 0
@@ -1584,6 +1594,11 @@
      "date": "2026-12-03",
      "subscribers": 10,
      "views": 9740
+    },
+    {
+     "date": "2026-12-04",
+     "subscribers": 10,
+     "views": 9740
     }
    ]
   },
@@ -1596,17 +1611,10 @@
     "03:30"
    ],
    "subscribers": 19,
-   "views": 10716,
+   "views": 10717,
    "uploads": 20,
    "analytics": true,
    "daily": [
-    {
-     "day": "2026-11-06",
-     "views": 388,
-     "estimatedMinutesWatched": 114,
-     "subscribersGained": 0,
-     "subscribersLost": 0
-    },
     {
      "day": "2026-11-07",
      "views": 182,
@@ -1771,6 +1779,13 @@
     {
      "day": "2026-11-30",
      "views": 1,
+     "estimatedMinutesWatched": 0,
+     "subscribersGained": 0,
+     "subscribersLost": 0
+    },
+    {
+     "day": "2026-12-01",
+     "views": 0,
      "estimatedMinutesWatched": 0,
      "subscribersGained": 0,
      "subscribersLost": 0
@@ -2088,6 +2103,11 @@
      "date": "2026-12-03",
      "subscribers": 19,
      "views": 10716
+    },
+    {
+     "date": "2026-12-04",
+     "subscribers": 19,
+     "views": 10717
     }
    ]
   }
@@ -3076,7 +3096,7 @@
    "privacy": "public",
    "publish_at": "2026-11-06T22:30:00.000Z",
    "views": 1593,
-   "likes": 44,
+   "likes": 43,
    "comments": 0,
    "analytics": {
     "views": 1593,
@@ -3706,7 +3726,7 @@
    "url": "https://youtube.com/shorts/96bXaFxSHYI",
    "privacy": "public",
    "publish_at": "2026-11-04T22:30:00.000Z",
-   "views": 260,
+   "views": 261,
    "likes": 4,
    "comments": 0,
    "analytics": {
@@ -3902,7 +3922,7 @@
    "url": "https://youtube.com/shorts/qq-nWdLaJSo",
    "privacy": "public",
    "publish_at": "2026-11-03T22:30:00.000Z",
-   "views": 394,
+   "views": 395,
    "likes": 5,
    "comments": 0,
    "analytics": {
@@ -4048,10 +4068,10 @@
    "likes": 4,
    "comments": 0,
    "analytics": {
-    "views": 483,
-    "estimatedMinutesWatched": 56,
+    "views": 485,
+    "estimatedMinutesWatched": 57,
     "averageViewDuration": 14,
-    "averageViewPercentage": 52.61,
+    "averageViewPercentage": 52.86,
     "subscribersGained": 0,
     "likes": 4,
     "shares": 0,
@@ -4146,10 +4166,10 @@
    "likes": 16,
    "comments": 0,
    "analytics": {
-    "views": 1009,
+    "views": 1010,
     "estimatedMinutesWatched": 153,
     "averageViewDuration": 17,
-    "averageViewPercentage": 52.349999999999994,
+    "averageViewPercentage": 52.46999999999999,
     "subscribersGained": 0,
     "likes": 16,
     "shares": 0,
@@ -6960,7 +6980,7 @@
    "url": "https://youtube.com/shorts/uCODTjlf20o",
    "privacy": "public",
    "publish_at": "2026-10-22T21:30:00.000Z",
-   "views": 1395,
+   "views": 1396,
    "likes": 12,
    "comments": 1,
    "analytics": {
@@ -8600,15 +8620,15 @@
    }
   ],
   "worker": {
-   "updated": "2026-12-04T07:52:44.897578+00:00",
-   "stage": "writing",
+   "updated": "2026-12-04T07:53:02.765513+00:00",
+   "stage": "dashboard",
    "failures": []
   },
   "schedule": "Cloud writer: hourly at :03. Cloud renderer: every 15 minutes at :13, :28, :43 and :58. Delayed runs catch up within existing limits.",
-  "snapshot_at": "2026-12-04T07:52:48.272606+00:00"
+  "snapshot_at": "2026-12-04T09:41:21.507800+00:00"
  },
  "insights": {
-  "updated": "2026-12-03T17:18:36+00:00",
+  "updated": "2026-12-04T09:41:16+00:00",
   "videos_analysed": 98,
   "rules": [
    {
@@ -8634,7 +8654,7 @@
   ],
   "start_hold": 0.943,
   "experiments": {
-   "outbreak-files": "under 32s"
+   "mystery-files": "under 32s"
   },
   "targets": {
    "words": [
@@ -8738,7 +8758,7 @@
      {
       "title": "How a Phone Number Broke a Rare-Book Heist",
       "views": 1010,
-      "watched": 52.349999999999994,
+      "watched": 52.46999999999999,
       "duration": 33.0,
       "hook": "Why did book thieves leave this clue?",
       "hook_style": "question"
