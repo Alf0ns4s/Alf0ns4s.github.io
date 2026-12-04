@@ -1,5 +1,5 @@
 {
- "synced": "2026-12-03T17:18:42+00:00",
+ "synced": "2026-12-04T07:52:48+00:00",
  "stats_updated": "2026-12-03T17:18:27+00:00",
  "channels": [
   {
@@ -8496,7 +8496,7 @@
    ],
    "all_channels_scheduled": false
   },
-  "updated": "2026-12-03T11:29:21.049839+00:00",
+  "updated": "2026-12-04T07:52:44.876160+00:00",
   "channels": [
    {
     "channel": "deep-sea-files",
@@ -8509,7 +8509,7 @@
     "reason": "Waiting for the scheduled ChatGPT cloud writer",
     "waiting_since": "2026-11-10T17:48:23.210201+00:00",
     "retry_at": null,
-    "expected_slot": "2026-12-04T00:30:00+02:00",
+    "expected_slot": "2026-12-05T00:30:00+02:00",
     "series": null,
     "part": null,
     "pending_requests": 0,
@@ -8534,7 +8534,7 @@
     "reason": "Waiting for the scheduled ChatGPT cloud writer",
     "waiting_since": "2026-11-10T21:28:53.155089+00:00",
     "retry_at": null,
-    "expected_slot": "2026-12-03T23:15:00+02:00",
+    "expected_slot": "2026-12-04T23:15:00+02:00",
     "series": null,
     "part": null,
     "pending_requests": 0,
@@ -8559,7 +8559,7 @@
     "reason": "Waiting for the scheduled ChatGPT cloud writer",
     "waiting_since": "2026-11-11T00:28:36.595167+00:00",
     "retry_at": null,
-    "expected_slot": "2026-12-04T02:15:00+02:00",
+    "expected_slot": "2026-12-05T02:15:00+02:00",
     "series": null,
     "part": null,
     "pending_requests": 0,
@@ -8584,7 +8584,7 @@
     "reason": "Waiting for the scheduled ChatGPT cloud writer",
     "waiting_since": "2026-11-11T13:43:46.841309+00:00",
     "retry_at": null,
-    "expected_slot": "2026-12-04T03:30:00+02:00",
+    "expected_slot": "2026-12-05T03:30:00+02:00",
     "series": "The Loading Bay",
     "part": 3,
     "pending_requests": 0,
@@ -8600,12 +8600,12 @@
    }
   ],
   "worker": {
-   "updated": "2026-12-03T11:29:38.535201+00:00",
-   "stage": "dashboard",
+   "updated": "2026-12-04T07:52:44.897578+00:00",
+   "stage": "writing",
    "failures": []
   },
   "schedule": "Cloud writer: hourly at :03. Cloud renderer: every 15 minutes at :13, :28, :43 and :58. Delayed runs catch up within existing limits.",
-  "snapshot_at": "2026-12-03T17:18:42.683291+00:00"
+  "snapshot_at": "2026-12-04T07:52:48.272606+00:00"
  },
  "insights": {
   "updated": "2026-12-03T17:18:36+00:00",
