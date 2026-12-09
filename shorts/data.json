@@ -1,6 +1,6 @@
 {
- "synced": "2026-12-09T02:34:52+00:00",
- "stats_updated": "2026-12-08T18:27:57+00:00",
+ "synced": "2026-12-09T05:46:49+00:00",
+ "stats_updated": "2026-12-09T05:46:36+00:00",
  "channels": [
   {
    "id": "deep-sea-files",
@@ -15,13 +15,6 @@
    "uploads": 26,
    "analytics": true,
    "daily": [
-    {
-     "day": "2026-11-11",
-     "views": 12,
-     "estimatedMinutesWatched": 1,
-     "subscribersGained": 1,
-     "subscribersLost": 0
-    },
     {
      "day": "2026-11-12",
      "views": 6,
@@ -185,6 +178,13 @@
     },
     {
      "day": "2026-12-05",
+     "views": 2,
+     "estimatedMinutesWatched": 0,
+     "subscribersGained": 0,
+     "subscribersLost": 0
+    },
+    {
+     "day": "2026-12-06",
      "views": 2,
      "estimatedMinutesWatched": 0,
      "subscribersGained": 0,
@@ -582,6 +582,11 @@
      "date": "2026-12-08",
      "subscribers": 22,
      "views": 19344
+    },
+    {
+     "date": "2026-12-09",
+     "subscribers": 22,
+     "views": 19344
     }
    ]
   },
@@ -598,13 +603,6 @@
    "uploads": 25,
    "analytics": true,
    "daily": [
-    {
-     "day": "2026-11-11",
-     "views": 9,
-     "estimatedMinutesWatched": 1,
-     "subscribersGained": 0,
-     "subscribersLost": 0
-    },
     {
      "day": "2026-11-12",
      "views": 19,
@@ -769,6 +767,13 @@
     {
      "day": "2026-12-05",
      "views": 1,
+     "estimatedMinutesWatched": 0,
+     "subscribersGained": 0,
+     "subscribersLost": 0
+    },
+    {
+     "day": "2026-12-06",
+     "views": 2,
      "estimatedMinutesWatched": 0,
      "subscribersGained": 0,
      "subscribersLost": 0
@@ -1131,6 +1136,11 @@
      "date": "2026-12-08",
      "subscribers": 8,
      "views": 9911
+    },
+    {
+     "date": "2026-12-09",
+     "subscribers": 8,
+     "views": 9911
     }
    ]
   },
@@ -1147,13 +1157,6 @@
    "uploads": 27,
    "analytics": true,
    "daily": [
-    {
-     "day": "2026-11-11",
-     "views": 66,
-     "estimatedMinutesWatched": 9,
-     "subscribersGained": 0,
-     "subscribersLost": 0
-    },
     {
      "day": "2026-11-12",
      "views": 19,
@@ -1318,6 +1321,13 @@
     {
      "day": "2026-12-05",
      "views": 2,
+     "estimatedMinutesWatched": 0,
+     "subscribersGained": 0,
+     "subscribersLost": 0
+    },
+    {
+     "day": "2026-12-06",
+     "views": 0,
      "estimatedMinutesWatched": 0,
      "subscribersGained": 0,
      "subscribersLost": 0
@@ -1659,6 +1669,11 @@
      "date": "2026-12-08",
      "subscribers": 10,
      "views": 9745
+    },
+    {
+     "date": "2026-12-09",
+     "subscribers": 10,
+     "views": 9745
     }
    ]
   },
@@ -1675,13 +1690,6 @@
    "uploads": 20,
    "analytics": true,
    "daily": [
-    {
-     "day": "2026-11-11",
-     "views": 10,
-     "estimatedMinutesWatched": 3,
-     "subscribersGained": 0,
-     "subscribersLost": 0
-    },
     {
      "day": "2026-11-12",
      "views": 3,
@@ -1846,6 +1854,13 @@
     {
      "day": "2026-12-05",
      "views": 0,
+     "estimatedMinutesWatched": 0,
+     "subscribersGained": 0,
+     "subscribersLost": 0
+    },
+    {
+     "day": "2026-12-06",
+     "views": 1,
      "estimatedMinutesWatched": 0,
      "subscribersGained": 0,
      "subscribersLost": 0
@@ -2188,6 +2203,11 @@
      "date": "2026-12-08",
      "subscribers": 19,
      "views": 10721
+    },
+    {
+     "date": "2026-12-09",
+     "subscribers": 19,
+     "views": 10721
     }
    ]
   }
@@ -2210,7 +2230,7 @@
    "likes": 4,
    "comments": 1,
    "analytics": {
-    "views": 350,
+    "views": 351,
     "estimatedMinutesWatched": 131,
     "averageViewDuration": 34,
     "averageViewPercentage": 49.14,
@@ -2741,11 +2761,11 @@
    "url": "https://youtube.com/shorts/tUtHQNOaJUc",
    "privacy": "public",
    "publish_at": "2026-11-07T22:30:00.000Z",
-   "views": 662,
+   "views": 664,
    "likes": 10,
    "comments": 0,
    "analytics": {
-    "views": 657,
+    "views": 658,
     "estimatedMinutesWatched": 92,
     "averageViewDuration": 16,
     "averageViewPercentage": 55.88000000000001,
@@ -3810,10 +3830,10 @@
    "likes": 4,
    "comments": 0,
    "analytics": {
-    "views": 263,
+    "views": 264,
     "estimatedMinutesWatched": 39,
     "averageViewDuration": 15,
-    "averageViewPercentage": 51.07000000000001,
+    "averageViewPercentage": 50.73,
     "subscribersGained": 0,
     "likes": 4,
     "shares": 0,
@@ -3906,7 +3926,7 @@
    "likes": 10,
    "comments": 0,
    "analytics": {
-    "views": 1071,
+    "views": 1072,
     "estimatedMinutesWatched": 160,
     "averageViewDuration": 19,
     "averageViewPercentage": 68.26,
@@ -4389,7 +4409,7 @@
    "url": "https://youtube.com/shorts/uh0EZ8yqNxA",
    "privacy": "public",
    "publish_at": "2026-11-01T21:15:00.000Z",
-   "views": 752,
+   "views": 754,
    "likes": 7,
    "comments": 0,
    "analytics": {
@@ -6807,10 +6827,10 @@
    "likes": 16,
    "comments": 1,
    "analytics": {
-    "views": 1059,
+    "views": 1060,
     "estimatedMinutesWatched": 155,
     "averageViewDuration": 17,
-    "averageViewPercentage": 48.88,
+    "averageViewPercentage": 48.85,
     "subscribersGained": 3,
     "likes": 16,
     "shares": 0,
@@ -7714,7 +7734,7 @@
    "url": "https://youtube.com/shorts/6Giz7gWBchE",
    "privacy": "public",
    "publish_at": "2026-10-19T00:30:00.000Z",
-   "views": 554,
+   "views": 555,
    "likes": 7,
    "comments": 1,
    "analytics": {
@@ -8700,15 +8720,15 @@
    }
   ],
   "worker": {
-   "updated": "2026-12-09T02:34:49.884116+00:00",
-   "stage": "writing",
+   "updated": "2026-12-09T02:35:07.449394+00:00",
+   "stage": "dashboard",
    "failures": []
   },
   "schedule": "Cloud writer: hourly at :03. Cloud renderer: every 15 minutes at :13, :28, :43 and :58. Delayed runs catch up within existing limits.",
-  "snapshot_at": "2026-12-09T02:34:52.832426+00:00"
+  "snapshot_at": "2026-12-09T05:46:49.332105+00:00"
  },
  "insights": {
-  "updated": "2026-12-08T18:28:04+00:00",
+  "updated": "2026-12-09T05:46:43+00:00",
   "videos_analysed": 98,
   "rules": [
    {
@@ -8734,7 +8754,7 @@
   ],
   "start_hold": 0.943,
   "experiments": {
-   "mystery-files": "under 32s"
+   "money-facts": "under 32s"
   },
   "targets": {
    "words": [
@@ -8806,7 +8826,7 @@
      {
       "title": "How a Roblox Horror Game Makes $30M From Plays",
       "views": 1060,
-      "watched": 48.88,
+      "watched": 48.85,
       "duration": 34.5,
       "hook": "What if a Roblox game earns $30 million?",
       "hook_style": "question"
