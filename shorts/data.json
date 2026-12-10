@@ -1,6 +1,6 @@
 {
- "synced": "2026-12-10T09:39:06+00:00",
- "stats_updated": "2026-12-10T09:38:51+00:00",
+ "synced": "2026-12-10T22:28:01+00:00",
+ "stats_updated": "2026-12-10T22:27:50+00:00",
  "channels": [
   {
    "id": "deep-sea-files",
@@ -11,7 +11,7 @@
     "00:30"
    ],
    "subscribers": 22,
-   "views": 19347,
+   "views": 19350,
    "uploads": 26,
    "analytics": true,
    "daily": [
@@ -187,6 +187,13 @@
      "day": "2026-12-07",
      "views": 6,
      "estimatedMinutesWatched": 2,
+     "subscribersGained": 0,
+     "subscribersLost": 0
+    },
+    {
+     "day": "2026-12-08",
+     "views": 2,
+     "estimatedMinutesWatched": 0,
      "subscribersGained": 0,
      "subscribersLost": 0
     }
@@ -591,7 +598,7 @@
     {
      "date": "2026-12-10",
      "subscribers": 22,
-     "views": 19347
+     "views": 19350
     }
    ]
   },
@@ -604,7 +611,7 @@
     "23:15"
    ],
    "subscribers": 8,
-   "views": 9916,
+   "views": 9917,
    "uploads": 25,
    "analytics": true,
    "daily": [
@@ -779,6 +786,13 @@
     {
      "day": "2026-12-07",
      "views": 0,
+     "estimatedMinutesWatched": 0,
+     "subscribersGained": 0,
+     "subscribersLost": 0
+    },
+    {
+     "day": "2026-12-08",
+     "views": 2,
      "estimatedMinutesWatched": 0,
      "subscribersGained": 0,
      "subscribersLost": 0
@@ -1150,7 +1164,7 @@
     {
      "date": "2026-12-10",
      "subscribers": 8,
-     "views": 9916
+     "views": 9917
     }
    ]
   },
@@ -1337,6 +1351,13 @@
     },
     {
      "day": "2026-12-07",
+     "views": 0,
+     "estimatedMinutesWatched": 0,
+     "subscribersGained": 0,
+     "subscribersLost": 0
+    },
+    {
+     "day": "2026-12-08",
      "views": 0,
      "estimatedMinutesWatched": 0,
      "subscribersGained": 0,
@@ -1875,6 +1896,13 @@
     },
     {
      "day": "2026-12-07",
+     "views": 1,
+     "estimatedMinutesWatched": 0,
+     "subscribersGained": 0,
+     "subscribersLost": 0
+    },
+    {
+     "day": "2026-12-08",
      "views": 1,
      "estimatedMinutesWatched": 0,
      "subscribersGained": 0,
@@ -2785,10 +2813,10 @@
    "likes": 10,
    "comments": 0,
    "analytics": {
-    "views": 662,
+    "views": 664,
     "estimatedMinutesWatched": 94,
     "averageViewDuration": 16,
-    "averageViewPercentage": 56.43,
+    "averageViewPercentage": 56.32,
     "subscribersGained": 0,
     "likes": 10,
     "shares": 0,
@@ -4433,10 +4461,10 @@
    "likes": 7,
    "comments": 0,
    "analytics": {
-    "views": 752,
+    "views": 754,
     "estimatedMinutesWatched": 96,
     "averageViewDuration": 16,
-    "averageViewPercentage": 56.24,
+    "averageViewPercentage": 56.38000000000001,
     "subscribersGained": 0,
     "likes": 7,
     "shares": 0,
@@ -7051,7 +7079,7 @@
    "url": "https://youtube.com/shorts/q2VMHnVtuwA",
    "privacy": "public",
    "publish_at": "2026-10-22T20:15:00.000Z",
-   "views": 226,
+   "views": 227,
    "likes": 1,
    "comments": 1,
    "analytics": {
@@ -7758,7 +7786,7 @@
    "likes": 7,
    "comments": 1,
    "analytics": {
-    "views": 554,
+    "views": 555,
     "estimatedMinutesWatched": 84,
     "averageViewDuration": 19,
     "averageViewPercentage": 48.19,
@@ -8674,7 +8702,7 @@
     "reason": "Waiting for the scheduled ChatGPT cloud writer",
     "waiting_since": "2026-11-10T21:28:53.155089+00:00",
     "retry_at": null,
-    "expected_slot": "2026-12-10T23:15:00+02:00",
+    "expected_slot": "2026-12-11T23:15:00+02:00",
     "series": null,
     "part": null,
     "pending_requests": 0,
@@ -8745,10 +8773,10 @@
    "failures": []
   },
   "schedule": "Cloud writer: hourly at :03. Cloud renderer: every 15 minutes at :13, :28, :43 and :58. Delayed runs catch up within existing limits.",
-  "snapshot_at": "2026-12-10T09:39:06.941401+00:00"
+  "snapshot_at": "2026-12-10T22:28:01.051055+00:00"
  },
  "insights": {
-  "updated": "2026-12-10T09:39:00+00:00",
+  "updated": "2026-12-10T22:27:57+00:00",
   "videos_analysed": 98,
   "rules": [
    {
@@ -8774,7 +8802,7 @@
   ],
   "start_hold": 0.943,
   "experiments": {
-   "deep-sea-files": "under 32s"
+   "outbreak-files": "under 32s"
   },
   "targets": {
    "words": [
