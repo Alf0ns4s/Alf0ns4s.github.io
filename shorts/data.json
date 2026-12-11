@@ -1,6 +1,6 @@
 {
- "synced": "2026-12-11T14:59:09+00:00",
- "stats_updated": "2026-12-11T05:53:24+00:00",
+ "synced": "2026-12-11T23:17:31+00:00",
+ "stats_updated": "2026-12-11T23:17:20+00:00",
  "channels": [
   {
    "id": "deep-sea-files",
@@ -11,7 +11,7 @@
     "00:30"
    ],
    "subscribers": 22,
-   "views": 19350,
+   "views": 19351,
    "uploads": 26,
    "analytics": true,
    "daily": [
@@ -186,6 +186,13 @@
     {
      "day": "2026-12-08",
      "views": 2,
+     "estimatedMinutesWatched": 0,
+     "subscribersGained": 0,
+     "subscribersLost": 0
+    },
+    {
+     "day": "2026-12-09",
+     "views": 4,
      "estimatedMinutesWatched": 0,
      "subscribersGained": 0,
      "subscribersLost": 0
@@ -596,7 +603,7 @@
     {
      "date": "2026-12-11",
      "subscribers": 22,
-     "views": 19350
+     "views": 19351
     }
    ]
   },
@@ -784,6 +791,13 @@
     {
      "day": "2026-12-08",
      "views": 2,
+     "estimatedMinutesWatched": 0,
+     "subscribersGained": 0,
+     "subscribersLost": 0
+    },
+    {
+     "day": "2026-12-09",
+     "views": 3,
      "estimatedMinutesWatched": 0,
      "subscribersGained": 0,
      "subscribersLost": 0
@@ -1351,6 +1365,13 @@
      "estimatedMinutesWatched": 0,
      "subscribersGained": 0,
      "subscribersLost": 0
+    },
+    {
+     "day": "2026-12-09",
+     "views": 0,
+     "estimatedMinutesWatched": 0,
+     "subscribersGained": 0,
+     "subscribersLost": 0
     }
    ],
    "audience": {
@@ -1891,6 +1912,13 @@
     {
      "day": "2026-12-08",
      "views": 1,
+     "estimatedMinutesWatched": 0,
+     "subscribersGained": 0,
+     "subscribersLost": 0
+    },
+    {
+     "day": "2026-12-09",
+     "views": 0,
      "estimatedMinutesWatched": 0,
      "subscribersGained": 0,
      "subscribersLost": 0
@@ -2805,10 +2833,10 @@
    "likes": 10,
    "comments": 0,
    "analytics": {
-    "views": 664,
+    "views": 665,
     "estimatedMinutesWatched": 94,
     "averageViewDuration": 16,
-    "averageViewPercentage": 56.32,
+    "averageViewPercentage": 56.39999999999999,
     "subscribersGained": 0,
     "likes": 10,
     "shares": 0,
@@ -3586,7 +3614,7 @@
    "url": "https://youtube.com/shorts/5SmYbSElyM8",
    "privacy": "public",
    "publish_at": "2026-11-05T22:30:00.000Z",
-   "views": 1223,
+   "views": 1224,
    "likes": 21,
    "comments": 0,
    "analytics": {
@@ -3870,12 +3898,12 @@
    "likes": 5,
    "comments": 0,
    "analytics": {
-    "views": 265,
+    "views": 267,
     "estimatedMinutesWatched": 40,
     "averageViewDuration": 15,
-    "averageViewPercentage": 50.95,
+    "averageViewPercentage": 50.92,
     "subscribersGained": 0,
-    "likes": 4,
+    "likes": 5,
     "shares": 0,
     "comments": 0
    },
@@ -6867,7 +6895,7 @@
    "likes": 16,
    "comments": 1,
    "analytics": {
-    "views": 1060,
+    "views": 1062,
     "estimatedMinutesWatched": 155,
     "averageViewDuration": 17,
     "averageViewPercentage": 48.85,
@@ -7075,10 +7103,10 @@
    "likes": 1,
    "comments": 1,
    "analytics": {
-    "views": 225,
+    "views": 226,
     "estimatedMinutesWatched": 29,
     "averageViewDuration": 14,
-    "averageViewPercentage": 36.82,
+    "averageViewPercentage": 37.27,
     "subscribersGained": 0,
     "likes": 1,
     "shares": 0,
@@ -7727,7 +7755,7 @@
    "likes": 4,
    "comments": 1,
    "analytics": {
-    "views": 570,
+    "views": 571,
     "estimatedMinutesWatched": 90,
     "averageViewDuration": 18,
     "averageViewPercentage": 55.61000000000001,
@@ -7774,7 +7802,7 @@
    "url": "https://youtube.com/shorts/6Giz7gWBchE",
    "privacy": "public",
    "publish_at": "2026-10-19T00:30:00.000Z",
-   "views": 555,
+   "views": 558,
    "likes": 7,
    "comments": 1,
    "analytics": {
@@ -7878,7 +7906,7 @@
    "url": "https://youtube.com/shorts/66hLUoCa31w",
    "privacy": "public",
    "publish_at": "2026-10-18T20:15:00.000Z",
-   "views": 277,
+   "views": 278,
    "likes": 5,
    "comments": 1,
    "analytics": {
@@ -8669,7 +8697,7 @@
     "reason": "Waiting for the scheduled ChatGPT cloud writer",
     "waiting_since": "2026-11-10T17:48:23.210201+00:00",
     "retry_at": null,
-    "expected_slot": "2026-12-12T00:30:00+02:00",
+    "expected_slot": "2026-12-13T00:30:00+02:00",
     "series": null,
     "part": null,
     "pending_requests": 0,
@@ -8694,7 +8722,7 @@
     "reason": "Waiting for the scheduled ChatGPT cloud writer",
     "waiting_since": "2026-11-10T21:28:53.155089+00:00",
     "retry_at": null,
-    "expected_slot": "2026-12-11T23:15:00+02:00",
+    "expected_slot": "2026-12-12T23:15:00+02:00",
     "series": null,
     "part": null,
     "pending_requests": 0,
@@ -8760,15 +8788,15 @@
    }
   ],
   "worker": {
-   "updated": "2026-12-11T14:59:06.629463+00:00",
-   "stage": "writing",
+   "updated": "2026-12-11T14:59:19.755796+00:00",
+   "stage": "dashboard",
    "failures": []
   },
   "schedule": "Cloud writer: hourly at :03. Cloud renderer: every 15 minutes at :13, :28, :43 and :58. Delayed runs catch up within existing limits.",
-  "snapshot_at": "2026-12-11T14:59:09.107230+00:00"
+  "snapshot_at": "2026-12-11T23:17:31.937071+00:00"
  },
  "insights": {
-  "updated": "2026-12-11T05:53:32+00:00",
+  "updated": "2026-12-11T23:17:27+00:00",
   "videos_analysed": 98,
   "rules": [
    {
@@ -8794,7 +8822,7 @@
   ],
   "start_hold": 0.943,
   "experiments": {
-   "outbreak-files": "under 32s"
+   "mystery-files": "under 32s"
   },
   "targets": {
    "words": [
