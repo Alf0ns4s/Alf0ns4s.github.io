@@ -1,5 +1,5 @@
 {
- "synced": "2026-12-11T23:32:09+00:00",
+ "synced": "2026-12-12T07:41:54+00:00",
  "stats_updated": "2026-12-11T23:31:55+00:00",
  "channels": [
   {
@@ -8684,7 +8684,7 @@
    ],
    "all_channels_scheduled": false
   },
-  "updated": "2026-12-11T14:59:06.606948+00:00",
+  "updated": "2026-12-12T07:41:51.123978+00:00",
   "channels": [
    {
     "channel": "deep-sea-files",
@@ -8747,7 +8747,7 @@
     "reason": "Waiting for the scheduled ChatGPT cloud writer",
     "waiting_since": "2026-11-11T00:28:36.595167+00:00",
     "retry_at": null,
-    "expected_slot": "2026-12-12T02:15:00+02:00",
+    "expected_slot": "2026-12-13T02:15:00+02:00",
     "series": null,
     "part": null,
     "pending_requests": 0,
@@ -8772,7 +8772,7 @@
     "reason": "Waiting for the scheduled ChatGPT cloud writer",
     "waiting_since": "2026-11-11T13:43:46.841309+00:00",
     "retry_at": null,
-    "expected_slot": "2026-12-12T03:30:00+02:00",
+    "expected_slot": "2026-12-13T03:30:00+02:00",
     "series": "The Loading Bay",
     "part": 3,
     "pending_requests": 0,
@@ -8788,12 +8788,12 @@
    }
   ],
   "worker": {
-   "updated": "2026-12-11T14:59:19.755796+00:00",
-   "stage": "dashboard",
+   "updated": "2026-12-12T07:41:51.146281+00:00",
+   "stage": "writing",
    "failures": []
   },
   "schedule": "Cloud writer: hourly at :03. Cloud renderer: every 15 minutes at :13, :28, :43 and :58. Delayed runs catch up within existing limits.",
-  "snapshot_at": "2026-12-11T23:32:09.442593+00:00"
+  "snapshot_at": "2026-12-12T07:41:53.981207+00:00"
  },
  "insights": {
   "updated": "2026-12-11T23:32:02+00:00",
