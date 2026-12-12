@@ -1,6 +1,6 @@
 {
- "synced": "2026-12-12T14:48:53+00:00",
- "stats_updated": "2026-12-12T14:48:40+00:00",
+ "synced": "2026-12-12T21:59:11+00:00",
+ "stats_updated": "2026-12-12T21:59:00+00:00",
  "channels": [
   {
    "id": "deep-sea-files",
@@ -186,6 +186,13 @@
     {
      "day": "2026-12-09",
      "views": 4,
+     "estimatedMinutesWatched": 0,
+     "subscribersGained": 0,
+     "subscribersLost": 0
+    },
+    {
+     "day": "2026-12-10",
+     "views": 1,
      "estimatedMinutesWatched": 0,
      "subscribersGained": 0,
      "subscribersLost": 0
@@ -792,6 +799,13 @@
      "estimatedMinutesWatched": 0,
      "subscribersGained": 0,
      "subscribersLost": 0
+    },
+    {
+     "day": "2026-12-10",
+     "views": 1,
+     "estimatedMinutesWatched": 0,
+     "subscribersGained": 0,
+     "subscribersLost": 0
     }
    ],
    "audience": {
@@ -1361,6 +1375,13 @@
      "estimatedMinutesWatched": 0,
      "subscribersGained": 0,
      "subscribersLost": 0
+    },
+    {
+     "day": "2026-12-10",
+     "views": 0,
+     "estimatedMinutesWatched": 0,
+     "subscribersGained": 0,
+     "subscribersLost": 0
     }
    ],
    "audience": {
@@ -1731,7 +1752,7 @@
     "03:30"
    ],
    "subscribers": 19,
-   "views": 10725,
+   "views": 10726,
    "uploads": 20,
    "analytics": true,
    "daily": [
@@ -1905,6 +1926,13 @@
     },
     {
      "day": "2026-12-09",
+     "views": 0,
+     "estimatedMinutesWatched": 0,
+     "subscribersGained": 0,
+     "subscribersLost": 0
+    },
+    {
+     "day": "2026-12-10",
      "views": 0,
      "estimatedMinutesWatched": 0,
      "subscribersGained": 0,
@@ -2267,7 +2295,7 @@
     {
      "date": "2026-12-12",
      "subscribers": 19,
-     "views": 10725
+     "views": 10726
     }
    ]
   }
@@ -2623,7 +2651,7 @@
    "url": "https://youtube.com/shorts/VUnUCejzQLU",
    "privacy": "public",
    "publish_at": "2026-11-08T22:30:00.000Z",
-   "views": 1051,
+   "views": 1052,
    "likes": 4,
    "comments": 0,
    "analytics": {
@@ -3610,10 +3638,10 @@
    "likes": 21,
    "comments": 0,
    "analytics": {
-    "views": 1223,
+    "views": 1224,
     "estimatedMinutesWatched": 197,
     "averageViewDuration": 18,
-    "averageViewPercentage": 60.42000000000001,
+    "averageViewPercentage": 60.31999999999999,
     "subscribersGained": 5,
     "likes": 21,
     "shares": 1,
@@ -3982,7 +4010,7 @@
    "url": "https://youtube.com/shorts/mGe76XcAsNk",
    "privacy": "public",
    "publish_at": "2026-11-04T21:15:00.000Z",
-   "views": 1072,
+   "views": 1073,
    "likes": 10,
    "comments": 0,
    "analytics": {
@@ -7091,14 +7119,14 @@
    "url": "https://youtube.com/shorts/q2VMHnVtuwA",
    "privacy": "public",
    "publish_at": "2026-10-22T20:15:00.000Z",
-   "views": 227,
+   "views": 228,
    "likes": 1,
    "comments": 1,
    "analytics": {
-    "views": 226,
-    "estimatedMinutesWatched": 29,
+    "views": 227,
+    "estimatedMinutesWatched": 30,
     "averageViewDuration": 14,
-    "averageViewPercentage": 37.27,
+    "averageViewPercentage": 37.16,
     "subscribersGained": 0,
     "likes": 1,
     "shares": 0,
@@ -8714,7 +8742,7 @@
     "reason": "Waiting for the scheduled ChatGPT cloud writer",
     "waiting_since": "2026-11-10T21:28:53.155089+00:00",
     "retry_at": null,
-    "expected_slot": "2026-12-12T23:15:00+02:00",
+    "expected_slot": "2026-12-13T23:15:00+02:00",
     "series": null,
     "part": null,
     "pending_requests": 0,
@@ -8785,10 +8813,10 @@
    "failures": []
   },
   "schedule": "Cloud writer: hourly at :03. Cloud renderer: every 15 minutes at :13, :28, :43 and :58. Delayed runs catch up within existing limits.",
-  "snapshot_at": "2026-12-12T14:48:53.425830+00:00"
+  "snapshot_at": "2026-12-12T21:59:11.590801+00:00"
  },
  "insights": {
-  "updated": "2026-12-12T14:48:48+00:00",
+  "updated": "2026-12-12T21:59:07+00:00",
   "videos_analysed": 98,
   "rules": [
    {
@@ -8877,7 +8905,7 @@
      },
      {
       "title": "How Steam Lets You Refund, Then Rebuy for Less",
-      "views": 1072,
+      "views": 1073,
       "watched": 68.26,
       "duration": 27.5,
       "hook": "Bought a Steam game before a sale?",
