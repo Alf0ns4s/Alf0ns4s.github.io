@@ -1,6 +1,6 @@
 {
- "synced": "2026-12-20T19:18:46+00:00",
- "stats_updated": "2026-12-20T12:17:43+00:00",
+ "synced": "2026-12-20T19:20:21+00:00",
+ "stats_updated": "2026-12-20T19:20:08+00:00",
  "channels": [
   {
    "id": "deep-sea-files",
@@ -11,7 +11,7 @@
     "00:30"
    ],
    "subscribers": 22,
-   "views": 19369,
+   "views": 19374,
    "uploads": 26,
    "analytics": true,
    "daily": [
@@ -606,7 +606,7 @@
     {
      "date": "2026-12-20",
      "subscribers": 22,
-     "views": 19369
+     "views": 19374
     }
    ]
   },
@@ -619,7 +619,7 @@
     "23:15"
    ],
    "subscribers": 8,
-   "views": 9933,
+   "views": 9934,
    "uploads": 25,
    "analytics": true,
    "daily": [
@@ -1180,7 +1180,7 @@
     {
      "date": "2026-12-20",
      "subscribers": 8,
-     "views": 9933
+     "views": 9934
     }
    ]
   },
@@ -2856,7 +2856,7 @@
    "url": "https://youtube.com/shorts/tUtHQNOaJUc",
    "privacy": "public",
    "publish_at": "2026-11-07T22:30:00.000Z",
-   "views": 673,
+   "views": 676,
    "likes": 10,
    "comments": 0,
    "analytics": {
@@ -4357,7 +4357,7 @@
    "url": "https://youtube.com/shorts/oPnRq7gc4gI",
    "privacy": "public",
    "publish_at": "2026-11-03T00:15:00.000Z",
-   "views": 1011,
+   "views": 1012,
    "likes": 16,
    "comments": 0,
    "analytics": {
@@ -8815,15 +8815,15 @@
    }
   ],
   "worker": {
-   "updated": "2026-12-20T19:18:43.719437+00:00",
-   "stage": "writing",
+   "updated": "2026-12-20T19:19:01.382851+00:00",
+   "stage": "dashboard",
    "failures": []
   },
   "schedule": "Cloud writer: hourly at :03. Cloud renderer: every 15 minutes at :13, :28, :43 and :58. Delayed runs catch up within existing limits.",
-  "snapshot_at": "2026-12-20T19:18:46.026801+00:00"
+  "snapshot_at": "2026-12-20T19:20:21.513206+00:00"
  },
  "insights": {
-  "updated": "2026-12-20T12:17:50+00:00",
+  "updated": "2026-12-20T19:20:15+00:00",
   "videos_analysed": 98,
   "rules": [
    {
@@ -8952,7 +8952,7 @@
      },
      {
       "title": "How a Phone Number Broke a Rare-Book Heist",
-      "views": 1011,
+      "views": 1012,
       "watched": 52.46999999999999,
       "duration": 33.0,
       "hook": "Why did book thieves leave this clue?",
