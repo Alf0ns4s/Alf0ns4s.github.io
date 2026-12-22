@@ -1,6 +1,6 @@
 {
- "synced": "2026-12-22T11:30:33+00:00",
- "stats_updated": "2026-12-22T10:14:34+00:00",
+ "synced": "2026-12-22T13:52:17+00:00",
+ "stats_updated": "2026-12-22T13:52:06+00:00",
  "channels": [
   {
    "id": "deep-sea-files",
@@ -4017,7 +4017,7 @@
    "url": "https://youtube.com/shorts/mGe76XcAsNk",
    "privacy": "public",
    "publish_at": "2026-11-04T21:15:00.000Z",
-   "views": 1076,
+   "views": 1077,
    "likes": 10,
    "comments": 0,
    "analytics": {
@@ -8815,15 +8815,15 @@
    }
   ],
   "worker": {
-   "updated": "2026-12-22T11:30:30.822392+00:00",
-   "stage": "writing",
+   "updated": "2026-12-22T11:30:46.071396+00:00",
+   "stage": "dashboard",
    "failures": []
   },
   "schedule": "Cloud writer: hourly at :03. Cloud renderer: every 15 minutes at :13, :28, :43 and :58. Delayed runs catch up within existing limits.",
-  "snapshot_at": "2026-12-22T11:30:33.621261+00:00"
+  "snapshot_at": "2026-12-22T13:52:17.777020+00:00"
  },
  "insights": {
-  "updated": "2026-12-22T10:14:41+00:00",
+  "updated": "2026-12-22T13:52:13+00:00",
   "videos_analysed": 98,
   "rules": [
    {
@@ -8912,7 +8912,7 @@
      },
      {
       "title": "How Steam Lets You Refund, Then Rebuy for Less",
-      "views": 1076,
+      "views": 1077,
       "watched": 68.15,
       "duration": 27.5,
       "hook": "Bought a Steam game before a sale?",
