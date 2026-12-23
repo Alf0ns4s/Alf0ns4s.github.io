@@ -1,5 +1,5 @@
 {
- "synced": "2026-12-23T18:59:55+00:00",
+ "synced": "2026-12-23T19:57:10+00:00",
  "stats_updated": "2026-12-23T18:59:43+00:00",
  "channels": [
   {
@@ -8711,7 +8711,7 @@
    ],
    "all_channels_scheduled": false
   },
-  "updated": "2026-12-23T13:42:09.686515+00:00",
+  "updated": "2026-12-23T19:57:07.040308+00:00",
   "channels": [
    {
     "channel": "deep-sea-files",
@@ -8815,12 +8815,12 @@
    }
   ],
   "worker": {
-   "updated": "2026-12-23T13:42:25.743186+00:00",
-   "stage": "dashboard",
+   "updated": "2026-12-23T19:57:07.077947+00:00",
+   "stage": "writing",
    "failures": []
   },
   "schedule": "Cloud writer: hourly at :03. Cloud renderer: every 15 minutes at :13, :28, :43 and :58. Delayed runs catch up within existing limits.",
-  "snapshot_at": "2026-12-23T18:59:55.836326+00:00"
+  "snapshot_at": "2026-12-23T19:57:09.930090+00:00"
  },
  "insights": {
   "updated": "2026-12-23T18:59:50+00:00",
