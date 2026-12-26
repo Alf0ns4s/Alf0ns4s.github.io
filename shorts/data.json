@@ -1,6 +1,6 @@
 {
- "synced": "2026-12-26T20:50:39+00:00",
- "stats_updated": "2026-12-26T17:40:40+00:00",
+ "synced": "2026-12-26T21:50:34+00:00",
+ "stats_updated": "2026-12-26T21:50:21+00:00",
  "channels": [
   {
    "id": "deep-sea-files",
@@ -187,6 +187,13 @@
      "day": "2026-12-23",
      "views": 1,
      "estimatedMinutesWatched": 0,
+     "subscribersGained": 0,
+     "subscribersLost": 0
+    },
+    {
+     "day": "2026-12-24",
+     "views": 10,
+     "estimatedMinutesWatched": 1,
      "subscribersGained": 0,
      "subscribersLost": 0
     }
@@ -797,6 +804,13 @@
      "estimatedMinutesWatched": 0,
      "subscribersGained": 0,
      "subscribersLost": 0
+    },
+    {
+     "day": "2026-12-24",
+     "views": 0,
+     "estimatedMinutesWatched": 0,
+     "subscribersGained": 0,
+     "subscribersLost": 0
     }
    ],
    "audience": {
@@ -1193,7 +1207,7 @@
     "02:15"
    ],
    "subscribers": 10,
-   "views": 9750,
+   "views": 9751,
    "uploads": 27,
    "analytics": true,
    "daily": [
@@ -1368,6 +1382,13 @@
     {
      "day": "2026-12-23",
      "views": 1,
+     "estimatedMinutesWatched": 0,
+     "subscribersGained": 0,
+     "subscribersLost": 0
+    },
+    {
+     "day": "2026-12-24",
+     "views": 0,
      "estimatedMinutesWatched": 0,
      "subscribersGained": 0,
      "subscribersLost": 0
@@ -1733,7 +1754,7 @@
     {
      "date": "2026-12-26",
      "subscribers": 10,
-     "views": 9750
+     "views": 9751
     }
    ]
   },
@@ -1921,6 +1942,13 @@
     {
      "day": "2026-12-23",
      "views": 1,
+     "estimatedMinutesWatched": 0,
+     "subscribersGained": 0,
+     "subscribersLost": 0
+    },
+    {
+     "day": "2026-12-24",
+     "views": 0,
      "estimatedMinutesWatched": 0,
      "subscribersGained": 0,
      "subscribersLost": 0
@@ -2662,7 +2690,7 @@
    "likes": 4,
    "comments": 0,
    "analytics": {
-    "views": 1052,
+    "views": 1053,
     "estimatedMinutesWatched": 147,
     "averageViewDuration": 15,
     "averageViewPercentage": 53.93,
@@ -2860,10 +2888,10 @@
    "likes": 10,
    "comments": 0,
    "analytics": {
-    "views": 678,
+    "views": 679,
     "estimatedMinutesWatched": 96,
     "averageViewDuration": 16,
-    "averageViewPercentage": 56.36,
+    "averageViewPercentage": 56.24,
     "subscribersGained": 0,
     "likes": 10,
     "shares": 0,
@@ -3925,10 +3953,10 @@
    "likes": 5,
    "comments": 0,
    "analytics": {
-    "views": 271,
-    "estimatedMinutesWatched": 40,
+    "views": 276,
+    "estimatedMinutesWatched": 41,
     "averageViewDuration": 15,
-    "averageViewPercentage": 50.59,
+    "averageViewPercentage": 51.31,
     "subscribersGained": 0,
     "likes": 5,
     "shares": 0,
@@ -4121,10 +4149,10 @@
    "likes": 5,
    "comments": 0,
    "analytics": {
-    "views": 398,
+    "views": 399,
     "estimatedMinutesWatched": 41,
     "averageViewDuration": 13,
-    "averageViewPercentage": 47.59,
+    "averageViewPercentage": 47.39,
     "subscribersGained": 1,
     "likes": 5,
     "shares": 0,
@@ -4606,10 +4634,10 @@
    "likes": 2,
    "comments": 1,
    "analytics": {
-    "views": 178,
+    "views": 180,
     "estimatedMinutesWatched": 26,
     "averageViewDuration": 16,
-    "averageViewPercentage": 52.56000000000001,
+    "averageViewPercentage": 52.21,
     "subscribersGained": 0,
     "likes": 2,
     "shares": 0,
@@ -8749,7 +8777,7 @@
     "reason": "Waiting for the scheduled ChatGPT cloud writer",
     "waiting_since": "2026-11-10T21:28:53.155089+00:00",
     "retry_at": null,
-    "expected_slot": "2026-12-26T23:15:00+02:00",
+    "expected_slot": "2026-12-27T23:15:00+02:00",
     "series": null,
     "part": null,
     "pending_requests": 0,
@@ -8815,15 +8843,15 @@
    }
   ],
   "worker": {
-   "updated": "2026-12-26T20:50:37.629584+00:00",
-   "stage": "writing",
+   "updated": "2026-12-26T20:50:51.163841+00:00",
+   "stage": "dashboard",
    "failures": []
   },
   "schedule": "Cloud writer: hourly at :03. Cloud renderer: every 15 minutes at :13, :28, :43 and :58. Delayed runs catch up within existing limits.",
-  "snapshot_at": "2026-12-26T20:50:39.647226+00:00"
+  "snapshot_at": "2026-12-26T21:50:33.992276+00:00"
  },
  "insights": {
-  "updated": "2026-12-26T17:40:45+00:00",
+  "updated": "2026-12-26T21:50:29+00:00",
   "videos_analysed": 98,
   "rules": [
    {
