@@ -1,6 +1,6 @@
 {
- "synced": "2026-12-27T13:01:33+00:00",
- "stats_updated": "2026-12-27T13:01:20+00:00",
+ "synced": "2026-12-27T13:17:51+00:00",
+ "stats_updated": "2026-12-27T13:17:40+00:00",
  "channels": [
   {
    "id": "deep-sea-files",
@@ -279,33 +279,9 @@
       "pct": 0.1
      }
     ],
-    "ages": [
-     {
-      "age": "13-17",
-      "pct": 20.0
-     },
-     {
-      "age": "18-24",
-      "pct": 7.0
-     },
-     {
-      "age": "25-34",
-      "pct": 34.7
-     },
-     {
-      "age": "35-44",
-      "pct": 29.9
-     },
-     {
-      "age": "45-54",
-      "pct": 8.0
-     },
-     {
-      "age": "55-64",
-      "pct": 0.4
-     }
-    ],
-    "since": "2026-10-13"
+    "ages": [],
+    "since": "2026-10-13",
+    "ages_error": "HttpError: <HttpError 500 when requesting https://youtubeanalytics.googleapis.com/v2/reports?ids=channel%3D%3DMINE&startDate=2026-10-13&endDate=2026-12-27&metrics=viewerPe"
    },
    "history": [
     {
@@ -8820,10 +8796,10 @@
    "failures": []
   },
   "schedule": "Cloud writer: hourly at :03. Cloud renderer: every 15 minutes at :13, :28, :43 and :58. Delayed runs catch up within existing limits.",
-  "snapshot_at": "2026-12-27T13:01:33.409831+00:00"
+  "snapshot_at": "2026-12-27T13:17:51.765455+00:00"
  },
  "insights": {
-  "updated": "2026-12-27T13:01:29+00:00",
+  "updated": "2026-12-27T13:17:46+00:00",
   "videos_analysed": 98,
   "rules": [
    {
