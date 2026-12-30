@@ -1,5 +1,5 @@
 {
- "synced": "2026-12-30T17:00:28+00:00",
+ "synced": "2026-12-30T21:19:04+00:00",
  "stats_updated": "2026-12-30T17:00:16+00:00",
  "channels": [
   {
@@ -8711,7 +8711,7 @@
    ],
    "all_channels_scheduled": false
   },
-  "updated": "2026-12-30T14:19:17.237301+00:00",
+  "updated": "2026-12-30T21:19:01.608533+00:00",
   "channels": [
    {
     "channel": "deep-sea-files",
@@ -8749,7 +8749,7 @@
     "reason": "Waiting for the scheduled ChatGPT cloud writer",
     "waiting_since": "2026-11-10T21:28:53.155089+00:00",
     "retry_at": null,
-    "expected_slot": "2026-12-30T23:15:00+02:00",
+    "expected_slot": "2026-12-31T23:15:00+02:00",
     "series": null,
     "part": null,
     "pending_requests": 0,
@@ -8815,12 +8815,12 @@
    }
   ],
   "worker": {
-   "updated": "2026-12-30T14:19:32.334397+00:00",
-   "stage": "dashboard",
+   "updated": "2026-12-30T21:19:01.655585+00:00",
+   "stage": "writing",
    "failures": []
   },
   "schedule": "Cloud writer: hourly at :03. Cloud renderer: every 15 minutes at :13, :28, :43 and :58. Delayed runs catch up within existing limits.",
-  "snapshot_at": "2026-12-30T17:00:28.653968+00:00"
+  "snapshot_at": "2026-12-30T21:19:04.039921+00:00"
  },
  "insights": {
   "updated": "2026-12-30T17:00:23+00:00",
