@@ -1,6 +1,6 @@
 {
- "synced": "2026-12-30T06:14:38+00:00",
- "stats_updated": "2026-12-29T23:39:10+00:00",
+ "synced": "2026-12-30T06:28:46+00:00",
+ "stats_updated": "2026-12-30T06:28:35+00:00",
  "channels": [
   {
    "id": "deep-sea-files",
@@ -11,17 +11,10 @@
     "00:30"
    ],
    "subscribers": 22,
-   "views": 19406,
+   "views": 19408,
    "uploads": 26,
    "analytics": true,
    "daily": [
-    {
-     "day": "2026-12-02",
-     "views": 3,
-     "estimatedMinutesWatched": 0,
-     "subscribersGained": 0,
-     "subscribersLost": 0
-    },
     {
      "day": "2026-12-03",
      "views": 8,
@@ -316,11 +309,6 @@
    },
    "history": [
     {
-     "date": "2026-10-29",
-     "subscribers": 11,
-     "views": 10403
-    },
-    {
      "date": "2026-11-01",
      "subscribers": 14,
      "views": 13416
@@ -614,6 +602,11 @@
      "date": "2026-12-29",
      "subscribers": 22,
      "views": 19406
+    },
+    {
+     "date": "2026-12-30",
+     "subscribers": 22,
+     "views": 19408
     }
    ]
   },
@@ -626,17 +619,10 @@
     "23:15"
    ],
    "subscribers": 8,
-   "views": 9945,
+   "views": 9946,
    "uploads": 25,
    "analytics": true,
    "daily": [
-    {
-     "day": "2026-12-02",
-     "views": 1,
-     "estimatedMinutesWatched": 0,
-     "subscribersGained": 0,
-     "subscribersLost": 0
-    },
     {
      "day": "2026-12-03",
      "views": 0,
@@ -896,11 +882,6 @@
     "since": "2026-10-13"
    },
    "history": [
-    {
-     "date": "2026-10-29",
-     "subscribers": 7,
-     "views": 4032
-    },
     {
      "date": "2026-11-01",
      "subscribers": 7,
@@ -1195,6 +1176,11 @@
      "date": "2026-12-29",
      "subscribers": 8,
      "views": 9945
+    },
+    {
+     "date": "2026-12-30",
+     "subscribers": 8,
+     "views": 9946
     }
    ]
   },
@@ -1211,13 +1197,6 @@
    "uploads": 27,
    "analytics": true,
    "daily": [
-    {
-     "day": "2026-12-02",
-     "views": 0,
-     "estimatedMinutesWatched": 0,
-     "subscribersGained": 0,
-     "subscribersLost": 0
-    },
     {
      "day": "2026-12-03",
      "views": 0,
@@ -1456,11 +1435,6 @@
     "since": "2026-10-13"
    },
    "history": [
-    {
-     "date": "2026-10-29",
-     "subscribers": 8,
-     "views": 4724
-    },
     {
      "date": "2026-11-01",
      "subscribers": 8,
@@ -1755,6 +1729,11 @@
      "date": "2026-12-29",
      "subscribers": 10,
      "views": 9755
+    },
+    {
+     "date": "2026-12-30",
+     "subscribers": 10,
+     "views": 9755
     }
    ]
   },
@@ -1771,13 +1750,6 @@
    "uploads": 20,
    "analytics": true,
    "daily": [
-    {
-     "day": "2026-12-02",
-     "views": 1,
-     "estimatedMinutesWatched": 0,
-     "subscribersGained": 0,
-     "subscribersLost": 0
-    },
     {
      "day": "2026-12-03",
      "views": 0,
@@ -2032,11 +2004,6 @@
     "since": "2026-10-16"
    },
    "history": [
-    {
-     "date": "2026-10-29",
-     "subscribers": 15,
-     "views": 5955
-    },
     {
      "date": "2026-11-01",
      "subscribers": 17,
@@ -2329,6 +2296,11 @@
     },
     {
      "date": "2026-12-29",
+     "subscribers": 19,
+     "views": 10732
+    },
+    {
+     "date": "2026-12-30",
      "subscribers": 19,
      "views": 10732
     }
@@ -2884,7 +2856,7 @@
    "url": "https://youtube.com/shorts/tUtHQNOaJUc",
    "privacy": "public",
    "publish_at": "2026-11-07T22:30:00.000Z",
-   "views": 680,
+   "views": 681,
    "likes": 10,
    "comments": 0,
    "analytics": {
@@ -8843,15 +8815,15 @@
    }
   ],
   "worker": {
-   "updated": "2026-12-30T06:14:35.707195+00:00",
-   "stage": "writing",
+   "updated": "2026-12-30T06:14:53.168083+00:00",
+   "stage": "dashboard",
    "failures": []
   },
   "schedule": "Cloud writer: hourly at :03. Cloud renderer: every 15 minutes at :13, :28, :43 and :58. Delayed runs catch up within existing limits.",
-  "snapshot_at": "2026-12-30T06:14:38.284946+00:00"
+  "snapshot_at": "2026-12-30T06:28:46.319948+00:00"
  },
  "insights": {
-  "updated": "2026-12-29T23:39:17+00:00",
+  "updated": "2026-12-30T06:28:41+00:00",
   "videos_analysed": 98,
   "rules": [
    {
