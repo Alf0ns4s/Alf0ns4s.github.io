@@ -1,6 +1,6 @@
 {
- "synced": "2026-12-30T06:28:46+00:00",
- "stats_updated": "2026-12-30T06:28:35+00:00",
+ "synced": "2026-12-30T14:05:57+00:00",
+ "stats_updated": "2026-12-30T14:05:46+00:00",
  "channels": [
   {
    "id": "deep-sea-files",
@@ -8820,10 +8820,10 @@
    "failures": []
   },
   "schedule": "Cloud writer: hourly at :03. Cloud renderer: every 15 minutes at :13, :28, :43 and :58. Delayed runs catch up within existing limits.",
-  "snapshot_at": "2026-12-30T06:28:46.319948+00:00"
+  "snapshot_at": "2026-12-30T14:05:57.778646+00:00"
  },
  "insights": {
-  "updated": "2026-12-30T06:28:41+00:00",
+  "updated": "2026-12-30T14:05:53+00:00",
   "videos_analysed": 98,
   "rules": [
    {
