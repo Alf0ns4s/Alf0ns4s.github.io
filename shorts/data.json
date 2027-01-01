@@ -1,6 +1,6 @@
 {
- "synced": "2027-01-01T22:43:11+00:00",
- "stats_updated": "2027-01-01T17:25:50+00:00",
+ "synced": "2027-01-01T23:38:42+00:00",
+ "stats_updated": "2027-01-01T23:38:31+00:00",
  "channels": [
   {
    "id": "deep-sea-files",
@@ -186,6 +186,13 @@
     {
      "day": "2026-12-29",
      "views": 3,
+     "estimatedMinutesWatched": 0,
+     "subscribersGained": 0,
+     "subscribersLost": 0
+    },
+    {
+     "day": "2026-12-30",
+     "views": 0,
      "estimatedMinutesWatched": 0,
      "subscribersGained": 0,
      "subscribersLost": 0
@@ -797,6 +804,13 @@
      "estimatedMinutesWatched": 0,
      "subscribersGained": 0,
      "subscribersLost": 0
+    },
+    {
+     "day": "2026-12-30",
+     "views": 0,
+     "estimatedMinutesWatched": 0,
+     "subscribersGained": 0,
+     "subscribersLost": 0
     }
    ],
    "audience": {
@@ -1371,6 +1385,13 @@
      "estimatedMinutesWatched": 0,
      "subscribersGained": 0,
      "subscribersLost": 0
+    },
+    {
+     "day": "2026-12-30",
+     "views": 3,
+     "estimatedMinutesWatched": 0,
+     "subscribersGained": 0,
+     "subscribersLost": 0
     }
    ],
    "audience": {
@@ -1924,6 +1945,13 @@
      "estimatedMinutesWatched": 0,
      "subscribersGained": 0,
      "subscribersLost": 0
+    },
+    {
+     "day": "2026-12-30",
+     "views": 0,
+     "estimatedMinutesWatched": 0,
+     "subscribersGained": 0,
+     "subscribersLost": 0
     }
    ],
    "audience": {
@@ -2375,10 +2403,10 @@
    "likes": 13,
    "comments": 0,
    "analytics": {
-    "views": 729,
-    "estimatedMinutesWatched": 118,
+    "views": 732,
+    "estimatedMinutesWatched": 119,
     "averageViewDuration": 24,
-    "averageViewPercentage": 77.29,
+    "averageViewPercentage": 77.09,
     "subscribersGained": 1,
     "likes": 13,
     "shares": 0,
@@ -4017,7 +4045,7 @@
    "url": "https://youtube.com/shorts/mGe76XcAsNk",
    "privacy": "public",
    "publish_at": "2026-11-04T21:15:00.000Z",
-   "views": 1085,
+   "views": 1086,
    "likes": 10,
    "comments": 0,
    "analytics": {
@@ -8815,15 +8843,15 @@
    }
   ],
   "worker": {
-   "updated": "2027-01-01T22:43:08.683380+00:00",
-   "stage": "writing",
+   "updated": "2027-01-01T22:43:22.726169+00:00",
+   "stage": "dashboard",
    "failures": []
   },
   "schedule": "Cloud writer: hourly at :03. Cloud renderer: every 15 minutes at :13, :28, :43 and :58. Delayed runs catch up within existing limits.",
-  "snapshot_at": "2027-01-01T22:43:11.527049+00:00"
+  "snapshot_at": "2027-01-01T23:38:42.941544+00:00"
  },
  "insights": {
-  "updated": "2027-01-01T17:25:58+00:00",
+  "updated": "2027-01-01T23:38:38+00:00",
   "videos_analysed": 98,
   "rules": [
    {
@@ -8849,7 +8877,7 @@
   ],
   "start_hold": 0.943,
   "experiments": {
-   "mystery-files": "under 32s"
+   "money-facts": "under 32s"
   },
   "targets": {
    "words": [
@@ -8912,7 +8940,7 @@
      },
      {
       "title": "How Steam Lets You Refund, Then Rebuy for Less",
-      "views": 1085,
+      "views": 1086,
       "watched": 68.2,
       "duration": 27.5,
       "hook": "Bought a Steam game before a sale?",
