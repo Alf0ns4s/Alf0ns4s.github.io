@@ -1,6 +1,6 @@
 {
- "synced": "2027-01-01T16:39:39+00:00",
- "stats_updated": "2027-01-01T14:51:43+00:00",
+ "synced": "2027-01-01T17:26:04+00:00",
+ "stats_updated": "2027-01-01T17:25:50+00:00",
  "channels": [
   {
    "id": "deep-sea-files",
@@ -11,7 +11,7 @@
     "00:30"
    ],
    "subscribers": 22,
-   "views": 19410,
+   "views": 19412,
    "uploads": 26,
    "analytics": true,
    "daily": [
@@ -606,7 +606,7 @@
     {
      "date": "2027-01-01",
      "subscribers": 22,
-     "views": 19410
+     "views": 19412
     }
    ]
   },
@@ -619,7 +619,7 @@
     "23:15"
    ],
    "subscribers": 8,
-   "views": 9949,
+   "views": 9951,
    "uploads": 25,
    "analytics": true,
    "daily": [
@@ -1180,7 +1180,7 @@
     {
      "date": "2027-01-01",
      "subscribers": 8,
-     "views": 9949
+     "views": 9951
     }
    ]
   },
@@ -3921,7 +3921,7 @@
    "url": "https://youtube.com/shorts/96bXaFxSHYI",
    "privacy": "public",
    "publish_at": "2026-11-04T22:30:00.000Z",
-   "views": 287,
+   "views": 288,
    "likes": 5,
    "comments": 0,
    "analytics": {
@@ -8815,15 +8815,15 @@
    }
   ],
   "worker": {
-   "updated": "2027-01-01T16:39:36.431064+00:00",
-   "stage": "writing",
+   "updated": "2027-01-01T16:39:49.768152+00:00",
+   "stage": "dashboard",
    "failures": []
   },
   "schedule": "Cloud writer: hourly at :03. Cloud renderer: every 15 minutes at :13, :28, :43 and :58. Delayed runs catch up within existing limits.",
-  "snapshot_at": "2027-01-01T16:39:39.076071+00:00"
+  "snapshot_at": "2027-01-01T17:26:04.424731+00:00"
  },
  "insights": {
-  "updated": "2027-01-01T14:51:49+00:00",
+  "updated": "2027-01-01T17:25:58+00:00",
   "videos_analysed": 98,
   "rules": [
    {
